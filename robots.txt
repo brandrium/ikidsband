@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://ikidsband.brandrium.kr/sitemap.xml
+
+#DaumWebMasterTool:28abec0e40df302f16d5eec4b3acf2235fe126492ecdce5cff99c3ee626b9429:ANvGM16H7lreemQleAEgWQ==
